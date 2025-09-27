@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="71dc1fe2-07b0-4a18-9090-e17af3dc8830" version="2">
+  <Properties>
+    <Name>NopeCopter's Maguindanao (Kudarat)</Name>
+    <Stability>Alpha</Stability>
+    <Teaser>Adds the Sultanate of Maguindanao under Kudarat to the game!</Teaser>
+    <Description>Adds the Sultanate of Maguindanao under Kudarat to the game!</Description>
+    <Authors>NopeCopter</Authors>
+    <SpecialThanks>EmeraldRange, Urdnot_Scott, Rhoze, Arilasqueto, Coiot, TopHatPaladin, Pineapple</SpecialThanks>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>1</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>1</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>1</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References />
+  <Blocks />
+  <Files>
+    <File md5="D60C1D603DC0FD10CED3BD256D44406B" import="1">Art/Atlases/MaguindanaoAlphaAtlas24.dds</File>
+    <File md5="F0A452D518D3203DD22D8DA09AAB2D7E" import="1">Art/Atlases/MaguindanaoAlphaAtlas32.dds</File>
+    <File md5="A56D594FB78ABB66B308DFE5F3AF1B90" import="1">Art/Atlases/MaguindanaoAlphaAtlas48.dds</File>
+    <File md5="55B1015B239B1F3179DB784A13A4F2D3" import="1">Art/Atlases/MaguindanaoAlphaAtlas64.dds</File>
+    <File md5="242FF5E22155107FBF05D5D2800E00B4" import="1">Art/Atlases/MaguindanaoAtlas_128.dds</File>
+    <File md5="9F717203BD7810E3F5DB3810D601E9CE" import="1">Art/Atlases/MaguindanaoAtlas_256.dds</File>
+    <File md5="19A9F38867A21EEFBF5E7ABBFFBB4A79" import="1">Art/Atlases/MaguindanaoAtlas_32.dds</File>
+    <File md5="469DB6688FD317B95F62DA334BCAF15B" import="1">Art/Atlases/MaguindanaoAtlas_45.dds</File>
+    <File md5="BC71F5AD72E8CA0EEC9BCDE352955122" import="1">Art/Atlases/MaguindanaoAtlas_64.dds</File>
+    <File md5="0C6468B9CB6ABB984201F1CE282B4E18" import="1">Art/Atlases/MaguindanaoAtlas_80.dds</File>
+    <File md5="B79C72118F34946CE6AA2AD4776590A7" import="1">Art/Atlases/MagUnitFlag32.dds</File>
+    <File md5="83A20FCC82A7F17A4AFFF8C1E39E21F8" import="1">Art/Atlases/MagUnitFlagSV.dds</File>
+    <File md5="459E65B9E0ED280F9DB18C152C131AC4" import="0">Art/KudaratArtDefines.sql</File>
+    <File md5="546766424D23152F510D383FDFCAC900" import="1">Art/Models/karakoa.fxsxml</File>
+    <File md5="138D19694EE65B2A83AD4481E3E8A85B" import="1">Art/Models/karakoa.gr2</File>
+    <File md5="5A8311BDDFB95C7C36515DC68B334E98" import="1">Art/Models/karakoa_diff.dds</File>
+    <File md5="A0259BA1FB1B544F89BBD5A07BE8B90F" import="1">Art/Models/karakoa_sref.dds</File>
+    <File md5="FC656D75B2D7964072650FE41BBC17ED" import="1">Art/Models/karakoa_sv.dds</File>
+    <File md5="998F9C88D92522385930415ACEFF3049" import="1">Art/Scenes/KudaratDOM.dds</File>
+    <File md5="ED9366221CF2F319A21EF3461A53F7C1" import="1">Art/Scenes/KudaratLS.dds</File>
+    <File md5="DC370AC0780457799FA9D4B8FB01E263" import="1">Art/Scenes/KudaratLS.xml</File>
+    <File md5="6EC02215D0A635DCC588C70A903F1949" import="1">Art/Scenes/Maguindanao.dds</File>
+    <File md5="0085E5C47C4D982D77BCFBA1E244CBE2" import="0">Audio/KudaratAudioDefines.sql</File>
+    <File md5="47FB287A10E0C7F6CC88BF7EEE45445F" import="1">Audio/Maguindanao_Peace.mp3</File>
+    <File md5="0FF773C7FAC39B985D6905B9DF7C2BDC" import="1">Audio/Maguindanao_War.mp3</File>
+    <File md5="F2F01FD3406739335A81443FE28410B9" import="0">Functions/MaguindanaoFunctions.lua</File>
+    <File md5="9FA38E11CC4F261EBA92032E9E148AC1" import="0">Functions/MaguindanaoFunctions.xml</File>
+    <File md5="D2D0CDBE39EDF8FA99082308E5D39421" import="1">Functions/Utilities/PlotIterators.lua</File>
+    <File md5="77E7DC8B334AB1A2E033F182EF35C09C" import="0">GameDefines/KudaratGameDefines.sql</File>
+    <File md5="72EA344CEC4593826F7D25E7167CF699" import="0">GameDefines/KudaratText.xml</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>Art/KudaratArtDefines.sql</UpdateDatabase>
+      <UpdateDatabase>Audio/KudaratAudioDefines.sql</UpdateDatabase>
+      <UpdateDatabase>GameDefines/KudaratGameDefines.sql</UpdateDatabase>
+      <UpdateDatabase>GameDefines/KudaratText.xml</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+  <EntryPoints>
+    <EntryPoint type="InGameUIAddin" file="Functions/MaguindanaoFunctions.lua">
+      <Name>Lua Functions</Name>
+      <Description>function deez nuts</Description>
+    </EntryPoint>
+  </EntryPoints>
+</Mod>

@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 12/4/2019 5:27:18 PM -->
+<GameData>
+	<Language_en_US>
+		<!--Tagalogs -->
+		<Row Tag="TXT_KEY_CIV_NC_MAGUINDANAO_ADJECTIVE">
+			<Text>Maguindanao</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NC_MAGUINDANAO_DESC">
+			<Text>Maguindanao Sultanate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NC_MAGUINDANAO_SHORT_DESC">
+			<Text>Maguindanao</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NC_MAGUINDANAO_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NC_MAGUINDANAO_TEXT_1">
+			<Text>The Sultanate of Maguindanao was a sultanate that ruled over most of the western part of Mindanao, an island in the southern Philippines. According to legend, the sultanate was founded by Sharif Kabungsuwan, a native of Johor who settled in Mindanao to preach Islam. He then married into the families of local chieftains to extend his power over most of the island, with power centered around what is now Cotabato City.[NEWLINE][NEWLINE]In addition to being a sizable trading power in Southeast Asia (trading particularly often with the Chinese, British, and Dutch), Maguindanao was also infamous for its raids, which terrified the native Visayans to the north as well as the later Spanish settlements in the region. Maguindanao grew its population through slave raids as well as through enticing traders to stay on the island, with slaves being able to obtain citizen status by converting to Islam. The kingdom's ethnic makeup was also quite diverse, with Maguindanao at its height behaving almost like a confederation of various ethnic groups all working together under the Sultan.[NEWLINE][NEWLINE]The Maguindanao Sultanate reached its height during the reign of the sultan Kudarat, whose diplomatic skill allowed him to unite large portions of Mindanao under his rule to resist Spanish incursions and fight the spread of Christianity in the Philippines. This marked the beginning of the Spanish-Moro Wars, pitting the Spanish-held Filipino territories in the north against the Islamic sultanates to the south. Maguindanao, along with the nearby Sultanate of Sulu, was one of the key players in this conflict, with support from other Southeast Asian Islamic sultanates providing support in their efforts. These conflicts continued for several hundred years, with the Spanish struggling to make significant headway against the Moro Sultanates nor put a stop to their raids.[NEWLINE][NEWLINE]Ultimately, Maguindanao would maintain its independence (albeit in a weakened state) until the United States obtained the Philippines as a result of their victory in the Spanish-American War, at which point they proceeded to engage in a long and brutal war of conquest against the southern "Moro" Filipino Sultanates that resulted in the dissolution of the Maguindanao Sultanate as a formal entity. Despite being conquered, however, the Moros (former Maguindanoo included) would continue to be a thorn in the side of anyone attempting to conquer the region - they put up significant resistance during the Japanese occupation of the Philippines in World War II, and even after the Philippines obtained independence, various Moro liberation groups would continue to fight the Filipino government until finally reaching a peace agreement in 2019.</Text>
+		</Row>
+		<!-- City Names -->
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_1">
+			<Text>Simuay</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_2">
+			<Text>Lamitan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_3">
+			<Text>T'bok</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_4">
+			<Text>Kuta Watu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_5">
+			<Text>Tamontaka</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_6">
+			<Text>Selangan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_7">
+			<Text>Tumbao</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_8">
+			<Text>Lalabuan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_9">
+			<Text>Bolong</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_10">
+			<Text>Manicahan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_11">
+			<Text>Sibuguey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_12">
+			<Text>Bayang</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_13">
+			<Text>Parang-Parang</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_14">
+			<Text>Tukuran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_15">
+			<Text>Polloc</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_16">
+			<Text>Makar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_17">
+			<Text>Glan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_18">
+			<Text>Inuk</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_19">
+			<Text>Sugut</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_20">
+			<Text>Pinagurasan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_21">
+			<Text>Dinas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_22">
+			<Text>Kumalarang</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_23">
+			<Text>Sirawan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_24">
+			<Text>Tran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_25">
+			<Text>Labuan Sug</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_26">
+			<Text>Lebak</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_27">
+			<Text>Digos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_28">
+			<Text>Malita</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_29">
+			<Text>Kuambog</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_MAGUINDANAO_30">
+			<Text>Butig</Text>
+		</Row>
+		<!-- Spy Names -->
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_9">
+			<Text>Datu Maputi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_8">
+			<Text>Silongan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_7">
+			<Text>Tidulay</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_6">
+			<Text>Barahaman</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_5">
+			<Text>Dimasangkay</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_4">
+			<Text>Salikula</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_3">
+			<Text>Laut Buisan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_2">
+			<Text>Kabungsuwan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_1">
+			<Text>Kuda</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_MAGUINDANAO_0">
+			<Text>Manamir</Text>
+		</Row>
+		<!-- Kalangitan -->
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT">
+			<Text>Kudarat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_KUDARAT_LIVED">
+			<Text>1581 – 1671 AD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_KUDARAT_NAME">
+			<Text>Kudarat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_KUDARAT_SUBTITLE">
+			<Text>Sultan of Maguindanao</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_KUDARAT_TITLES_1">
+			<Text>Sultan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_KUDARAT_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_KUDARAT_TEXT_1">
+			<Text>Sultan Muhammad Dipatuan Kudarat was the 7th sultan of Maguindanao, and perhaps its most powerful and successful of all. Growing up experiencing life in the court of the Buayan Sultanate, his first few years after being crowned sultan in 1619 were nonetheless spent warring with the Buayan Sultan for control over the waterways of the Pulangi river. Before long, however, the two seemingly reconciled as the Buayan crown passed to a new sultan, and Kudarat began focusing his efforts on curbing the spread of Christian missionary activity throughout the region. The first major conflict between Kudarat and the Spanish (aside from a raid on Cebu he had launched to secure artillery for the war against Buayan) was over Spanish fortification of the region of Caraga. Through Kudarat's influence, the Caraga region put up significant resistance to Spanish colonization, although after two years the people of Caraga were pacified.[NEWLINE][NEWLINE]Not long after, Kudarat would organize a raid alongside the Sulug people to assault the Spanish settlement of Dapitan, as well as a series of raids in the Visayas region to the north. This led to the Spanish establishing the fortress of Zamboanga in far-western Mindanao and launching an assault toward Kudarat's homeland in 1637. This expedition met with initial success, as the Spanish successfully captured Kudarat's capital of Lamitan (in modern-day Sulu), then pursuing him onto the island of Mindanao. The Iranun who served under Kudarat put up a particularly fierce resistance in their forts, but eventually they fell, and a wounded Kudarat was forced to retreat further inland.[NEWLINE][NEWLINE]A turning point came when the Spanish began to approach the lands of the Maranao people. Kudarat, in need of new allies, rushed to the Maranao lands to hold a conference, where he gave a speech that inspired the Maranao people to resist the Spanish and secure their own freedom. This worked, and the Spanish were forced out of Maranao lands. At the same time, Kudarat finally reached an understanding with the sultan of Buayan with regards to a joint resistance effort against the Spanish, and a Spanish assault on Kudarat's new capital of SImuay was repulsed, further turning the tides in Kudarat's favor. Finally, in 1645, the governor of Zamboanga personally arrived to negotiate a peace treaty, in which Kudarat's sovereignty over large portions of Mindanao were recognized. As a result of this peace, trade was reopened, and Maguindanao experienced a golden age.[NEWLINE][NEWLINE]This peace lasted for 10 years, until disagreements regarding raid plunder and the conduct of Jesuit priests in Maguindanao lands led to another war. In response to an anticipated Spanish assault, Kudarat called for a jihad against the Spanish, requesting support from the sultans of Sulu, Brunei, Ternate, and Makassar to defend Islam from the Catholic invaders. This massive Spanish assault never arrived, but the Spanish and Maguindanao did proceed to engage in a back-and-forth war with no major victories until the actions of the Chinese pirate warlord Koxinga to the north forced the Spanish to abandon their forts in Zamboanga and Ternate in 1662. [NEWLINE][NEWLINE]Kudarat leapt at the opportunity provided by Koxinga's distraction, and he quickly made the fortress of Zamboanga and the people around it into his vassals. From this point onward, the Spanish kept their distance from Maguindanao, having lost their primary foothold on Mindanao, and Maguindanao remained at peace until Kudarat's death in 1671. </Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DOM_NC_KUDARAT_TEXT">
+			<Text>
+				May the light of God shine rightly upon you, great Sultan Kudarat, ruler of Maguindanao! Founded as Islam was introduced to the island of Mindanao, your sultanate become the dominant force in the region, striking terror into the hearts of the Visayans with their raiding prowess. But it was you, Kudarat, who led Maguindanao to victory in its time of greatest need, and brought the sultanate to the zenith of its power. Fighting to keep the Catholic and Jesuit missionaries out of your sultanate, you waged a war against the Spaniards and united the peoples of Mindanao and beyond in your quest to defend your homeland from the invaders and secure dominance over the Moro Gulf. Your dedication to resistance sparked a fervor that would ensure Maguindanao's sovereignty for another 200 years more, outlasting even the Spanish presence in the Philippines.
+				[NEWLINE][NEWLINE]Oh, Kudarat! Your people once again face the threat of invasion from unknown and powerful forces. Can you defend your homelands from infidels? Can you unite the people of the faith under your command? Can you build a civilization that will stand the test of time?
+			</Text>
+		</Row>
+		<!-- Diplomacy -->
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT_FIRSTGREETING_1">
+			<Text>Salutations, stranger. I am Sultan Muhammad Kudarat, and I welcome you to Maguindanao. I trust you are here to exchange your wares?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT_DEFEATED_1">
+			<Text>I pray God strikes you down for your blasphemy and greed now that I cannot.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT_ATTACKED_HOSTILE_1">
+			<Text>So it has come to this... do your worst, heathen!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT_DEC_FRIENDSHIP_1">
+			<Text>In a cutthroat land such as this, having a trustworthy ally is invaluable. What say you? Would you be willing to make a Declaration of Friendship?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT_DENOUNCE_1">
+			<Text>It's high time the rest of the world learned of your impudent ways, you scoundrel.[NEWLINE][NEWLINE]([COLOR_WARNING_TEXT]They have publicly denounced us! NOTE: You are not at war.[ENDCOLOR])</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT_DENOUNCE_FRIEND_1">
+			<Text>I believe I've bought more than enough time, now, to stop pretending I like you.[NEWLINE][NEWLINE]([COLOR_WARNING_TEXT]They have publicly denounced us! NOTE: You are not at war.[ENDCOLOR])</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT_DOW_GENERIC_1">
+			<Text>Your reckless and vile actions have made you a threat that I must now dispatch.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_KUDARAT_RESPONSE_TO_BEING_DENOUNCED_1">
+			<Text>And why should I care about the words of an infidel?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MAGUINDANAO_INFLUENTIAL_ON_AI_1">
+			<Text>Our people are now eating your pastil and dancing the Sagayan! I worry the rest of the world will also succumb to the influence of your culture.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_MAGUINDANAO_INFLUENTIAL_ON_HUMAN_1">
+			<Text>We are glad to see that your people are eating our pastil and dancing the Sagayan. The amazing works of our civilization are truly inspiring!</Text>
+		</Row>
+		<!-- Bayanihan -->
+		<Row Tag="TXT_KEY_TRAIT_NC_MAGUINDANAO_SHORT">
+			<Text>The One Born to Rule</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NC_MAGUINDANAO">
+			<Text>Naval units gain Combat Strength based on your [ICON_FAITH] Faith output. Gain an extra Trade Route whenever you convert another civilization's capital for the first time.</Text>
+		</Row>
+		<!-- Maharlika -->
+		<Row Tag="TXT_KEY_UNIT_NC_KARAKOA">
+			<Text>Karakoa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NC_KARAKOA_TEXT">
+			<Text>Karakoa were large outrigger ships from the Philippines, distinct from other traditional Philippine sailing vessels in that they were equipped with platforms for transporting warriors and for fighting at sea. Maguindanao in particular employed Karakoa for their ability to outmaneuver and outspeed Spanish galleons, frustrating Spanish attempts to control their raids. In peacetime, karakoa were also used as trade vessels.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NC_KARAKOA_HELP">
+			<Text>Replaces the Privateer. Grants a small Growth bonus to your nearest city upon pillaging an improvement in an enemy city that follows another religion. +1 [ICON_MOVES] Movement when starting its turn next to an enemy naval unit.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NC_KARAKOA_STRATEGY">
+			<Text>The Karakoa is the Maguindanao unique unit, replacing the Privateer. Aside from being able to plunder Gold, it can also grant your nearest city a burst of Food upon pillaging an improvement in a city that doesn't follow your religion. To help you reach those cities, the Karakoa can also move even faster than usual when next to an enemy ship, allowing it to slip past enemy lines. Use the Karakoa to plunder enemy cities and grow your own while fending off their navy to make the most of your wars.</Text>
+		</Row>
+		<!-- Palengke -->
+		<Row Tag="TXT_KEY_BUILDING_NC_KUTA">
+			<Text>Kuta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NC_KUTA_TEXT">
+			<Text>Kuta is a term that can mean both "city" and "fortress", though in the context of the Philippines it generally meant "fortress". These kutas were generally built out of wood or stone, and they were generally surrounded by a network of trenches. In addition to its defensive utility, a kuta also often served as a palace for a local lord. While not wholly unique to them, Muslim sultanates in the southern Philippines, most notably the Maguindanao Sultanate, were especially prolific in their kuta-building - it's said that, at its height, the Maguindanao Sultanate blanketed the western coast in kutas to prevent Spanish incursions. However, Spanish and later American assaults destroyed almost all kutas in Mindanao during their invasions, leaving very few - if any - standing today.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_KUTA_STRATEGY">
+			<Text>The Kuta is Maguindanao's unique replacement for the Castle, granting extra XP to your units as they're built for every trade route you have going with a city of the same faith. This lets you turn your religious allies into power for your military. The Kuta also siphons Faith from the enemy for a few turns when you kill one of their units within the city's borders - perfect for fueling your religious dominance and collecting more trade partners to give your units more starting XP. With the Kuta, even a defensive war can be turned to your advantage, so build them on the front lines whenever possible.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_KUTA_HELP">
+			<Text>Replaces the Castle. Provides extra XP to built units based on the number of cities that share your religion and are trading with your city. When an enemy unit is killed in a city with a Kuta, siphon some Faith from the owner of that unit for a few turns.</Text>
+		</Row>
+		<!-- Karakoa Promotion -->
+		<Row Tag="TXT_KEY_PROMOTION_NC_KARAKOA">
+			<Text>Karakoa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_NC_KARAKOA_HELP">
+			<Text>Gain an additional Movement when adjacent to an enemy unit.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>
